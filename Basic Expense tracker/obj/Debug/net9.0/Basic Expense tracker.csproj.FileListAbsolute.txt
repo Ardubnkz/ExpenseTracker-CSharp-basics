@@ -1,0 +1,14 @@
+E:\GitHub\GitHub\ExpenseTracker C# basics\Basic Expense tracker\bin\Debug\net9.0\Basic Expense tracker.exe
+E:\GitHub\GitHub\ExpenseTracker C# basics\Basic Expense tracker\bin\Debug\net9.0\Basic Expense tracker.deps.json
+E:\GitHub\GitHub\ExpenseTracker C# basics\Basic Expense tracker\bin\Debug\net9.0\Basic Expense tracker.runtimeconfig.json
+E:\GitHub\GitHub\ExpenseTracker C# basics\Basic Expense tracker\bin\Debug\net9.0\Basic Expense tracker.dll
+E:\GitHub\GitHub\ExpenseTracker C# basics\Basic Expense tracker\bin\Debug\net9.0\Basic Expense tracker.pdb
+E:\GitHub\GitHub\ExpenseTracker C# basics\Basic Expense tracker\obj\Debug\net9.0\Basic Expense tracker.GeneratedMSBuildEditorConfig.editorconfig
+E:\GitHub\GitHub\ExpenseTracker C# basics\Basic Expense tracker\obj\Debug\net9.0\Basic Expense tracker.AssemblyInfoInputs.cache
+E:\GitHub\GitHub\ExpenseTracker C# basics\Basic Expense tracker\obj\Debug\net9.0\Basic Expense tracker.AssemblyInfo.cs
+E:\GitHub\GitHub\ExpenseTracker C# basics\Basic Expense tracker\obj\Debug\net9.0\Basic Expense tracker.csproj.CoreCompileInputs.cache
+E:\GitHub\GitHub\ExpenseTracker C# basics\Basic Expense tracker\obj\Debug\net9.0\Basic Expense tracker.dll
+E:\GitHub\GitHub\ExpenseTracker C# basics\Basic Expense tracker\obj\Debug\net9.0\refint\Basic Expense tracker.dll
+E:\GitHub\GitHub\ExpenseTracker C# basics\Basic Expense tracker\obj\Debug\net9.0\Basic Expense tracker.pdb
+E:\GitHub\GitHub\ExpenseTracker C# basics\Basic Expense tracker\obj\Debug\net9.0\Basic Expense tracker.genruntimeconfig.cache
+E:\GitHub\GitHub\ExpenseTracker C# basics\Basic Expense tracker\obj\Debug\net9.0\ref\Basic Expense tracker.dll
